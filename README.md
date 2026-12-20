@@ -7,11 +7,11 @@ Cameron7108 for the python code that inspired this mod
 
 ## Setup
 
-1. Be sure you have Fabric installed on Minecraft 26.2
+1. Be sure you have Fabric installed on Minecraft 26.3
 
 2. (IF USING OLLAMA) Download Ollama from https://ollama.com and pull the ai model you wish to use (if choosing a cloud model, be sure to run it before using in the mod so you can sign in to Ollama from the terminal)
 
-3. (IF USING OPENAI) Put your OpenAI API key into the dedicated OpenAI API key slot in the config menu and input the name of the model you desire to use (you will need to wait until a later step to do this)
+3. (IF USING OPENAI OR GEMINI) Put your OpenAI (or Gemini) API key into the dedicated OpenAI API key slot in the config menu and input the name of the model you desire to use (you will need to wait until a later step to do this)
 
 4. Download a copy of yt-dlp if you would like the model to be able to play sounds from YouTube (the exe executable, available at https://github.com/yt-dlp/yt-dlp/releases )
 
