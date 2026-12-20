@@ -17,9 +17,9 @@ public class LabeledEditBox extends EditBox {
     }
 
     @Override
-    public void extractWidgetRenderState(GuiGraphicsExtractor guiGraphics, int mouseX, int mouseY, float delta) {
+    public void extractWidgetRenderState(GuiGraphicsExtractor guiGraphics) {
         // Draw the base EditBox first
-        super.extractWidgetRenderState(guiGraphics, mouseX, mouseY, delta);
+        super.extractWidgetRenderState(guiGraphics);
         if (myFont == null || label == null)
             return;
 

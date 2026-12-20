@@ -47,7 +47,7 @@ public class ClientKeybinds implements ClientModInitializer {
         // Create HUD element for showing current playing YouTube title
         Identifier hudId = Identifier.fromNamespaceAndPath("assets.autosocial", "now_playing_hud");
 
-        HudElement element = (GuiGraphicsExtractor drawContext, DeltaTracker tickDelta) -> {
+        HudElement element = (GuiGraphicsExtractor drawContext) -> {
             if (!SHOW_VIDEO_HUD) return;
 
             String title = AutoSocialLogic.getCurrentPlayingTitle();
