@@ -563,7 +563,7 @@ public class AutoSocialLogic {
         // Ignore message if player username is blacklisted
         if (PlayerList != null && !PlayerList.isEmpty()) {
             for (String blockedPlayer : PlayerList) {
-                if (full.contains(blockedPlayer) && blockedPlayer.length() >= 2) {
+                if (full.contains(blockedPlayer) && full.contains(TRIGGER) && blockedPlayer.length() >= 2) {
                     full = "Hello " + AI_NAME + ". A player by the name of " + blockedPlayer + " tried to send you a message, but they have been BANNED from doing so for crimes of unspeakable evil. Please shame them for their crimes (feel free to make up some sort of silly evil crime they committed to shame them about)";
                     break;
                 }
